@@ -98,7 +98,7 @@ If you use this framework in your research, please cite:
 ```
 @misc{ctml2025,
   title={CTML: A Comprehensive Framework for Continuous Testing in Machine Learning Operations},
-  author={[Your Name]},
+  author={[Bestoun S. Ahmed]},
   year={2025}
 }
 ```
